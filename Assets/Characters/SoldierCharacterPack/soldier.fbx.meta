@@ -1,0 +1,547 @@
+fileFormatVersion: 2
+guid: 0329f9900cf52e1478b395083fa2a255
+ModelImporter:
+  serializedVersion: 26
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: Head
+  - first:
+      1: 100002
+    second: Neck1
+  - first:
+      1: 100004
+    second: Neck
+  - first:
+      1: 100006
+    second: Spine2
+  - first:
+      1: 100008
+    second: Spine1
+  - first:
+      1: 100010
+    second: Spine
+  - first:
+      1: 100012
+    second: Hips
+  - first:
+      1: 100014
+    second: LeftFootToeBase_End
+  - first:
+      1: 100016
+    second: RightHandThumb2_End
+  - first:
+      1: 100018
+    second: RightHandIndex3_End
+  - first:
+      1: 100020
+    second: //RootNode
+  - first:
+      1: 100022
+    second: RightInHandThumb
+  - first:
+      1: 100024
+    second: soldier_Military_Male_Lod_1
+  - first:
+      1: 100026
+    second: RightFootToeBase_End
+  - first:
+      1: 100028
+    second: LeftHandIndex3_End
+  - first:
+      1: 100030
+    second: LeftHandThumb2_End
+  - first:
+      1: 100032
+    second: RightLeg
+  - first:
+      1: 100034
+    second: RightUpLeg
+  - first:
+      1: 100036
+    second: LeftToeBase
+  - first:
+      1: 100038
+    second: LeftFoot
+  - first:
+      1: 100040
+    second: LeftLeg
+  - first:
+      1: 100042
+    second: LeftUpLeg
+  - first:
+      1: 100044
+    second: RightHandIndex2
+  - first:
+      1: 100046
+    second: RightHandIndex1
+  - first:
+      1: 100048
+    second: RightHandThumb1
+  - first:
+      1: 100050
+    second: RightHand
+  - first:
+      1: 100052
+    second: RightForeArm
+  - first:
+      1: 100054
+    second: RightArm
+  - first:
+      1: 100056
+    second: RightShoulder
+  - first:
+      1: 100058
+    second: LeftHandIndex2
+  - first:
+      1: 100060
+    second: LeftHandIndex1
+  - first:
+      1: 100062
+    second: LeftHandThumb1
+  - first:
+      1: 100064
+    second: LeftInHandThumb
+  - first:
+      1: 100066
+    second: LeftHand
+  - first:
+      1: 100068
+    second: LeftForeArm
+  - first:
+      1: 100070
+    second: LeftArm
+  - first:
+      1: 100072
+    second: LeftShoulder
+  - first:
+      1: 100074
+    second: HeadTop_End
+  - first:
+      1: 100076
+    second: RightToeBase
+  - first:
+      1: 100078
+    second: RightFoot
+  - first:
+      4: 400000
+    second: Head
+  - first:
+      4: 400002
+    second: Neck1
+  - first:
+      4: 400004
+    second: Neck
+  - first:
+      4: 400006
+    second: Spine2
+  - first:
+      4: 400008
+    second: Spine1
+  - first:
+      4: 400010
+    second: Spine
+  - first:
+      4: 400012
+    second: Hips
+  - first:
+      4: 400014
+    second: LeftFootToeBase_End
+  - first:
+      4: 400016
+    second: RightHandThumb2_End
+  - first:
+      4: 400018
+    second: RightHandIndex3_End
+  - first:
+      4: 400020
+    second: //RootNode
+  - first:
+      4: 400022
+    second: RightInHandThumb
+  - first:
+      4: 400024
+    second: soldier_Military_Male_Lod_1
+  - first:
+      4: 400026
+    second: RightFootToeBase_End
+  - first:
+      4: 400028
+    second: LeftHandIndex3_End
+  - first:
+      4: 400030
+    second: LeftHandThumb2_End
+  - first:
+      4: 400032
+    second: RightLeg
+  - first:
+      4: 400034
+    second: RightUpLeg
+  - first:
+      4: 400036
+    second: LeftToeBase
+  - first:
+      4: 400038
+    second: LeftFoot
+  - first:
+      4: 400040
+    second: LeftLeg
+  - first:
+      4: 400042
+    second: LeftUpLeg
+  - first:
+      4: 400044
+    second: RightHandIndex2
+  - first:
+      4: 400046
+    second: RightHandIndex1
+  - first:
+      4: 400048
+    second: RightHandThumb1
+  - first:
+      4: 400050
+    second: RightHand
+  - first:
+      4: 400052
+    second: RightForeArm
+  - first:
+      4: 400054
+    second: RightArm
+  - first:
+      4: 400056
+    second: RightShoulder
+  - first:
+      4: 400058
+    second: LeftHandIndex2
+  - first:
+      4: 400060
+    second: LeftHandIndex1
+  - first:
+      4: 400062
+    second: LeftHandThumb1
+  - first:
+      4: 400064
+    second: LeftInHandThumb
+  - first:
+      4: 400066
+    second: LeftHand
+  - first:
+      4: 400068
+    second: LeftForeArm
+  - first:
+      4: 400070
+    second: LeftArm
+  - first:
+      4: 400072
+    second: LeftShoulder
+  - first:
+      4: 400074
+    second: HeadTop_End
+  - first:
+      4: 400076
+    second: RightToeBase
+  - first:
+      4: 400078
+    second: RightFoot
+  - first:
+      43: 4300000
+    second: soldier_Military_Male_Lod_1
+  - first:
+      95: 9500000
+    second: //RootNode
+  - first:
+      111: 11100000
+    second: //RootNode
+  - first:
+      137: 13700000
+    second: soldier_Military_Male_Lod_1
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 3
+    materialSearch: 1
+    materialLocation: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 0.01
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 0
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    meshOptimizationFlags: -1
+    indexFormat: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 4
+    normalCalculationMode: 0
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: soldier(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hips
+      parentName: 
+      position: {x: -3.7234042e-18, y: 0.963794, z: 0.03985525}
+      rotation: {x: 0, y: -0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftUpLeg
+      parentName: 
+      position: {x: -0.09633789, y: -0.032732543, z: -0.000000007152557}
+      rotation: {x: 0.000000021855694, y: 0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftLeg
+      parentName: 
+      position: {x: -0, y: -0.4173, z: -0.017299652}
+      rotation: {x: 0.008726534, y: 0, z: -0, w: 0.9999619}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftFoot
+      parentName: 
+      position: {x: -0.00012604713, y: -0.39189997, z: -0.008476867}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftToeBase
+      parentName: 
+      position: {x: 0.0018328666, y: -0.120640054, z: 0.082822636}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftFootToeBase_End
+      parentName: 
+      position: {x: -0, y: 0.0018087599, z: 0.10362336}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightUpLeg
+      parentName: 
+      position: {x: 0.09633789, y: -0.032732543, z: -0.000000007152557}
+      rotation: {x: 0.000000021855694, y: 0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightLeg
+      parentName: 
+      position: {x: -0, y: -0.4173, z: -0.017299652}
+      rotation: {x: 0.008726534, y: 0, z: -0, w: 0.9999619}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightFoot
+      parentName: 
+      position: {x: -0.00012606621, y: -0.39189997, z: -0.008476867}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightToeBase
+      parentName: 
+      position: {x: 0.0018330956, y: -0.120640054, z: 0.082822636}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightFootToeBase_End
+      parentName: 
+      position: {x: -0.00003194809, y: 0.0018087599, z: 0.10362336}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Spine
+      parentName: 
+      position: {x: 2.646978e-25, y: 0.092263184, z: 0.015771331}
+      rotation: {x: 0.000000021855694, y: 0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Spine1
+      parentName: 
+      position: {x: -0, y: 0.16254029, z: -0.0016560555}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Spine2
+      parentName: 
+      position: {x: -0, y: 0.13639648, z: -0.01292305}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftShoulder
+      parentName: 
+      position: {x: -0.06144226, y: 0.10187011, z: -0.037932433}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftArm
+      parentName: 
+      position: {x: -0.12319092, y: -0.01112976, z: -0.01793457}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftForeArm
+      parentName: 
+      position: {x: -0.2768701, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftHand
+      parentName: 
+      position: {x: -0.27873778, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftHandIndex1
+      parentName: 
+      position: {x: -0.115738526, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftHandIndex2
+      parentName: 
+      position: {x: -0.040578, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftHandIndex3_End
+      parentName: 
+      position: {x: -0.040430907, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftInHandThumb
+      parentName: 
+      position: {x: -0.031459656, y: -0.010028992, z: 0.0400235}
+      rotation: {x: -0.04488046, y: 0.100698866, z: -0.04488047, w: 0.99289036}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftHandThumb1
+      parentName: 
+      position: {x: -0.043298338, y: -0.010028992, z: 0.020796204}
+      rotation: {x: -0.038626924, y: 0.004656474, z: -0.07817676, w: 0.99618006}
+      scale: {x: 1, y: 1, z: 1}
+    - name: LeftHandThumb2_End
+      parentName: 
+      position: {x: -0.03736206, y: -0.020137023, z: 0.017261047}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Neck
+      parentName: 
+      position: {x: -0, y: 0.13877441, z: -0.043541867}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Neck1
+      parentName: 
+      position: {x: -0, y: 0.04340027, z: 0.009268952}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Head
+      parentName: 
+      position: {x: -1.0587912e-24, y: 0.04026611, z: 0.008585205}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: HeadTop_End
+      parentName: 
+      position: {x: -5.1704583e-18, y: 0.17886597, z: 0.0012312889}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightShoulder
+      parentName: 
+      position: {x: 0.061401974, y: 0.10187011, z: -0.037932433}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightArm
+      parentName: 
+      position: {x: 0.123231195, y: -0.01112976, z: -0.01793457}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightForeArm
+      parentName: 
+      position: {x: 0.2768701, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightHand
+      parentName: 
+      position: {x: 0.27873778, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightHandIndex1
+      parentName: 
+      position: {x: 0.115738526, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightHandIndex2
+      parentName: 
+      position: {x: 0.040578, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightHandIndex3_End
+      parentName: 
+      position: {x: 0.040430907, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightInHandThumb
+      parentName: 
+      position: {x: 0.03175812, y: -0.010028992, z: 0.03981964}
+      rotation: {x: -0.04409775, y: -0.09553712, z: 0.04409776, w: 0.99347043}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightHandThumb1
+      parentName: 
+      position: {x: 0.042937927, y: -0.010019073, z: 0.021231841}
+      rotation: {x: -0.040661257, y: -0.010029947, z: 0.07749786, w: 0.9961126}
+      scale: {x: 1, y: 1, z: 1}
+    - name: RightHandThumb2_End
+      parentName: 
+      position: {x: 0.03742401, y: -0.020137023, z: 0.017029267}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: soldier_Military_Male_Lod_1
+      parentName: 
+      position: {x: 0, y: 0.89283925, z: 0.05437925}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 0.01
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 0
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 3
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
